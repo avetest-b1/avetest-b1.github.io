@@ -1,0 +1,1 @@
+import{B as s,G as o,gt as a}from"./ci5gUNoE.js";import{F as t,f as r}from"./7HK0Yo3f.js";function f(s){const f=r();a(()=>t(f.locale),()=>{o(()=>{s()})})}s();export{f as t};
